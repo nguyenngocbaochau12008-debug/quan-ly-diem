@@ -72,4 +72,4 @@ st.pyplot(fig)
 
 # Thông tin người tạo (chữ nhỏ cuối trang)
 st.divider()
-st.caption(f"Người tạo: {HO_TEN} - MSSV: {MSSV}")
+st.caption(f"Người tạo: Nguyễn Ngọc Bảo Châu - MSSV: 051308011641")
